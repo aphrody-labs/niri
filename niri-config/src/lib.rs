@@ -3099,4 +3099,15 @@ mod tests {
         "#,
         );
     }
+
+    #[test]
+    fn bundled_themes_parse() {
+        for theme in [
+            include_str!("../../resources/themes/golden-hour.kdl"),
+            include_str!("../../resources/themes/ink.kdl"),
+            include_str!("../../resources/themes/pale.kdl"),
+        ] {
+            Config::parse_mem(theme).unwrap_or_else(|err| panic!("{err:?}"));
+        }
+    }
 }

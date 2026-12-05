@@ -1,0 +1,23 @@
+// Dark ink theme: near-black umber with cool highlights.
+layout {
+    background-color "#0E0A08"
+
+    focus-ring {
+        width 3
+        active-color "#F5D6A7"
+        inactive-color "#3A2A20"
+        urgent-color "#C0503A"
+    }
+
+    border {
+        width 2
+        active-color "#9F6348"
+        inactive-color "#2B211B"
+        urgent-color "#C0503A"
+    }
+
+    shadow {
+        on
+        color "#00000099"
+    }
+}

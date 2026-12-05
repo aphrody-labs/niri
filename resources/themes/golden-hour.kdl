@@ -1,0 +1,23 @@
+// Default desktop theme: golden hour, sampled palette. Loaded with the niri config (layout section).
+layout {
+    background-color "#25140A"
+
+    focus-ring {
+        width 3
+        active-color "#D79871"
+        inactive-color "#562C17"
+        urgent-color "#9F6348"
+    }
+
+    border {
+        width 2
+        active-color "#E6B288"
+        inactive-color "#68523F"
+        urgent-color "#9F6348"
+    }
+
+    shadow {
+        on
+        color "#25140A80"
+    }
+}
